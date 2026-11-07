@@ -8,7 +8,7 @@ on:
 
 jobs:
   # Prove the core library + tests build and pass on Linux (validates the
-  # cross-platform net8.0 / netstandard2.0 targets).
+  # cross-platform net10.0 / netstandard2.0 targets).
   library:
     name: Library + tests (Linux)
     runs-on: ubuntu-latest
@@ -17,7 +17,7 @@ jobs:
 
       - uses: actions/setup-dotnet@v4
         with:
-          dotnet-version: 8.0.x
+          dotnet-version: 10.0.x
 
       - name: Restore
         run: dotnet restore RP.Math.Vector3.Tests/RP.Math.Tests.csproj
@@ -37,7 +37,7 @@ jobs:
 
       - uses: actions/setup-dotnet@v4
         with:
-          dotnet-version: 8.0.x
+          dotnet-version: 10.0.x
 
       - name: Restore
         run: dotnet restore RP.Math.Vector3.sln

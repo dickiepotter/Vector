@@ -24,7 +24,7 @@ jobs:
 
       - uses: actions/setup-dotnet@v4
         with:
-          dotnet-version: 8.0.x
+          dotnet-version: 10.0.x
 
       - name: Publish
         run: dotnet publish RP.Math.Vector3.Visualizer/RP.Math.Vector3.Visualizer.csproj -c Release -o publish

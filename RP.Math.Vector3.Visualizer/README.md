@@ -29,7 +29,7 @@ Then open the printed `http://localhost:<port>` URL.
 dotnet publish RP.Math.Vector3.Visualizer -c Release
 ```
 
-The output under `bin/Release/net8.0/publish/wwwroot` is a static site that can be hosted anywhere
+The output under `bin/Release/net10.0/publish/wwwroot` is a static site that can be hosted anywhere
 (GitHub Pages, any static host).
 
 ## How it's wired
